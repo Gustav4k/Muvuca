@@ -1,0 +1,10 @@
+node_modules/
+dist*/
+.env
+design/teste/
+design/amostras*
+design/estilo-*.png
+design/opcoes.png
+design/quati.*
+design/cacareco.*
+design/icone.svg

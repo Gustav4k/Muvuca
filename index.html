@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; font-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'">
+<title>Muvuca</title>
+<link rel="stylesheet" href="styles.css">
+<div id="foco" aria-hidden="true"></div>
+<div id="arrasto" aria-hidden="true"></div>
+<div id="mesa">
+  <section class="janela principal">
+    <header id="topo" class="faixa"><h1 id="titulo">Muvuca</h1></header>
+    <div class="ferramentas">
+      <button id="trocar">Trocar pasta</button>
+      <button id="recarregar">Olhar de novo</button>
+      <div id="filtros" aria-label="Filtros"></div>
+    </div>
+    <main id="rolagem" class="dentro">
+      <div id="avisos"></div>
+      <div id="lista"></div>
+      <div id="aparencia" hidden></div>
+      <button id="subir" aria-label="Voltar ao topo">↑</button>
+    </main>
+    <div class="rodape">
+      <p id="status" role="status"></p>
+      <div id="carregando" hidden><i></i></div>
+    </div>
+  </section>
+  <aside id="lateral">
+    <section class="janela pastas">
+      <h2 class="faixa">Para onde vão</h2>
+      <div id="categorias" class="dentro" aria-label="Tipos de arquivo"></div>
+    </section>
+    <section class="janela pedido">
+      <h2 class="faixa">Muvuca</h2>
+      <div class="dentro">
+        <img src="icons/muvuca.png" alt="" width="40" height="40">
+        <p id="pergunta"></p>
+        <button id="arrumar">Arrumar</button>
+      </div>
+    </section>
+  </aside>
+</div>
+<div id="barra">
+  <span class="marca"><img src="icons/muvuca.png" alt="" width="20" height="20">Muvuca</span>
+  <nav aria-label="Seções">
+    <i id="pilula" aria-hidden="true"></i>
+    <button data-ver="bagunca" aria-current="page">Bagunça <span class="conta" id="conta"></span></button>
+    <button data-ver="historico">Histórico</button>
+    <button data-ver="aparencia">Configurações</button>
+  </nav>
+  <p id="versao"></p>
+</div>
+<script src="base.js"></script>
+<script src="app.js"></script>
