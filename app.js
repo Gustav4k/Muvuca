@@ -172,7 +172,7 @@ async function consultar() {
   $('baixar').hidden = !novo;
   if (novo && $('avisos').dataset.versao !== novo.versao) {
     const a = el('div', '', 'aviso'), corpo = el('div'), d = el('details');
-    corpo.append(el('h2', `Muvuca ${novo.versao} disponível`), el('small', 'Baixe o novo Muvuca.exe na página da release.'));
+    corpo.append(el('h2', `Muvuca ${novo.versao} disponível`), el('small', 'Baixe o Muvuca-Setup.exe na página da release e abra para atualizar.'));
     d.append(el('summary', 'O que mudou'), el('pre', limpa(novo.notas)));
     a.append(corpo, botao('Abrir no GitHub', () => window.hub.baixar(), 'forte'), d);
     $('avisos').dataset.versao = novo.versao;

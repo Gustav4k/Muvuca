@@ -7,7 +7,7 @@ Arruma a pasta Downloads (ou outra que você escolher) no Windows.
 - Arrumar nunca apaga nem sobrescreve arquivos. Subpastas, atalhos e downloads pela metade ficam onde estão.
 - Temas, cores, fontes e animações à escolha.
 
-Baixe o `Muvuca.exe` na [última release](https://github.com/Gustav4k/Muvuca/releases/latest). O arquivo é portátil e não é assinado, então o Windows pode mostrar um aviso na primeira vez.
+Baixe o `Muvuca-Setup.exe` na [última release](https://github.com/Gustav4k/Muvuca/releases/latest). Ele instala o app e cria os atalhos. Não é assinado, então o Windows pode mostrar um aviso na primeira vez.
 
 ## Desenvolvimento
 

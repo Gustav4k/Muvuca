@@ -1,6 +1,6 @@
 {
   "name": "muvuca",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Muvuca: arruma a pasta Downloads sem apagar nada",
   "author": "Gustav4k",
   "license": "MIT",
@@ -8,13 +8,14 @@
   "scripts": {
     "start": "electron .",
     "test": "node test.js",
-    "dist": "node test.js && electron-builder --win portable --publish never"
+    "dist": "node test.js && electron-builder --win nsis --publish never"
   },
   "build": {
     "appId": "io.github.gustav4k.muvuca",
     "productName": "Muvuca",
     "files": ["main.js", "core.js", "preload.js", "index.html", "styles.css", "base.js", "app.js", "icons/**", "fonts/**", "package.json"],
-    "win": { "artifactName": "Muvuca.exe", "icon": "icons/muvuca.png" }
+    "nsis": { "oneClick": true, "perMachine": false },
+    "win": { "artifactName": "Muvuca-Setup.exe", "icon": "icons/muvuca.png" }
   },
   "devDependencies": {
     "electron": "^45.5.0",
